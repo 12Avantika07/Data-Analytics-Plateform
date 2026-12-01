@@ -310,3 +310,5 @@ Prediction pages here for your final submission._
 
 Built as a complete, runnable full-stack AI/ML system — every statistic, chart, insight,
 and prediction shown by the UI is computed live from the uploaded dataset, not hardcoded.
+#   D a t a - A n a l y t i c s - P l a t e f o r m  
+ 
